@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "afkbott.aternos.me",
-    "port": 63278,
+    "ip": "MCLiteSMP.aternos.me:17933",
+    "port": 17933,
     "version": "",
     "try-creative": false
   },
